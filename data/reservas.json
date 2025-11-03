@@ -1,0 +1,13 @@
+{
+  "reservas": [
+    {
+      "id": "8bb812f3-4a9a-44d4-a527-5ab59e7274bd",
+      "hotel": "Hotel Paraíso",
+      "tipo_habitacion": "doble",
+      "num_huespedes": 3,
+      "fecha_inicio": "2025-11-10",
+      "fecha_fin": "2025-11-12",
+      "estado": "pendiente"
+    }
+  ]
+}
